@@ -469,6 +469,121 @@ const APPS = [
         a: "Check the sound and music switches inside the game, then make sure the Ring/Silent switch on the side of the iPhone is not set to silent and the volume is turned up. Like most games, it stays silent when the device is muted."
       }
     ]
+  },
+  {
+    id: "puffpile",
+    name: "Puffpile · 毛球塔",
+    tagline: "Triple-match tile stacking puzzle with 60 handcrafted levels, fully offline.",
+    bundleId: "com.aicoding.puffpile",
+    category: "Games",
+    platform: "iPhone (iOS 17+)",
+    accent: "#FF8C73",
+    icon: "🐑",
+    appStoreUrl: "",
+    summary:
+      "Puffpile is an offline tile-matching puzzle. Tiles are piled in overlapping layers; only the topmost uncovered tile can be picked, and every picked tile flies into one of seven tray slots. Collect three tiles of the same fruit or animal and they vanish. With only seven slots, the order you pick matters — fill the tray without a match and the level is lost. The game ships with 60 levels across six chapters (8 layers deep, 15 to 216 tiles, up to 10 tile suits), three tools (undo, shuffle and hint), star ratings and coins. All artwork is drawn in code and all music and sound effects are synthesised on the device, so the whole game works with no network. There are no ads, no account and no third-party SDK; progress is stored on the device.",
+    practices: {
+      onDevice:
+        "Coins, unlocked levels, star ratings, best scores and the sound / music / haptics switches are stored on your device with SwiftData and UserDefaults. They are never transmitted to us.",
+      cloud: "No cloud sync and no server of our own. Progress stays on the device; deleting the app deletes the data.",
+      account: "No account or sign-up is required.",
+      tracking:
+        "No advertising identifiers, cross-app tracking, device fingerprinting, analytics or third-party SDKs are used.",
+      ads: "The app contains no ads.",
+      purchases:
+        "Two consumable coin packs are available, both processed by Apple through the App Store: 800 coins and 5,000 coins, used for the tools and a revive. We never receive your payment details; Apple provides only aggregate sales reports. Coins are not a subscription and nothing renews automatically.",
+      children:
+        "Puffpile is a casual puzzle game suitable for all ages and is rated 4+ on the App Store. It has no account, no chat or social feature, no advertising, no analytics and no third-party SDK, and collects no personal data.",
+      dataCollected: "No personal data is collected. Progress, coins and preferences are stored only on your device."
+    },
+    faqs: [
+      {
+        q: "Does Puffpile need an internet connection?",
+        a: "No. All 60 levels, the artwork, the music and the sound effects work fully offline. A network is used only when you buy something through the App Store or restore a purchase."
+      },
+      {
+        q: "How do I play?",
+        a: "Tap a tile that is not covered by another tile. It flies into one of the seven tray slots at the bottom. When three tiles of the same kind sit in the tray they disappear. Clear the whole pile to finish the level; if the tray fills up with seven tiles and no triple is possible, the level is lost."
+      },
+      {
+        q: "What do the three tools do?",
+        a: "Undo puts the last tile back on the pile, Shuffle re-arranges the remaining tiles while keeping the same kinds, and Hint highlights a set of tiles you can pick right now. Each tool has a few free uses per level, then costs coins."
+      },
+      {
+        q: "How are stars and coins awarded?",
+        a: "Three stars need a clear without using any tool inside the level's par time; two stars allow one tool and a slightly longer time; otherwise you get one star. Coins are based on the number of tiles, your stars and the longest combo."
+      },
+      {
+        q: "How do I reset my progress?",
+        a: "Open Settings inside the game and choose “清空游戏进度”. This clears levels, stars and coins stored on the device. Coin packs you bought are tied to your Apple ID and are not affected."
+      },
+      {
+        q: "There is no sound. What should I check?",
+        a: "Check the music and sound switches in Settings, then make sure the Ring/Silent switch on the side of the iPhone is not set to silent and that the volume is turned up. Like most games, Puffpile stays silent when the device is muted."
+      }
+    ]
+  },
+  {
+    id: "shadowgarden",
+    name: "Shadow Garden · 影园 / 影園",
+    tagline: "Shadow-casting paper puzzle: move, scale and rotate paper shapes until their shadows fill the silhouette on the wall.",
+    bundleId: "com.aicoding.shadowgarden",
+    category: "Games",
+    platform: "iPhone (iOS 17+)",
+    accent: "#F6C978",
+    icon: "🕯️",
+    appStoreUrl: "",
+    summary:
+      "Shadow Garden is an offline shadow-casting puzzle game with 60 levels across six chapters. Each level shows a silhouette painted on a dark wall and a small pile of paper cut-outs lying on the table under a brass lamp. You drag a paper shape to move its shadow, pinch to change how close it is to the lamp — which changes how large its shadow is — and turn the knob to rotate it. The level is solved when the shadows fill the painted silhouette without spilling over the edges. Everything is drawn in code and all music and sound effects are synthesised on the device, so the game works with no network. There are no ads, no account, no timers that punish you and no third-party SDK; progress is stored on the device.",
+    practices: {
+      onDevice:
+        "Unlocked levels, star ratings, best times, fireflies, the chapter progress and the local copy of the Garden Pass entitlement are stored on your device with SwiftData and UserDefaults. They are never transmitted to us.",
+      cloud:
+        "No cloud sync, no account and no server of our own. Progress stays on the device; deleting the app deletes the data unless you restore a purchase through the App Store.",
+      account: "No account or sign-up is required.",
+      tracking:
+        "No advertising identifiers, cross-app tracking, device fingerprinting, analytics or third-party SDKs are used.",
+      ads: "The app contains no ads of any kind.",
+      purchases:
+        "Three in-app purchases are available and all are processed by Apple through the App Store: 30 fireflies (consumable), 120 fireflies (consumable) and the Garden Pass (non-consumable, permanent). We never receive your payment details; Apple provides only aggregate sales reports. Purchases can be restored on any device with the same Apple ID.",
+      children:
+        "Shadow Garden is a calm puzzle game suitable for all ages and is rated 4+ on the App Store. It has no account, no chat or social feature, no advertising, no analytics and no third-party SDK, and collects no personal data.",
+      dataCollected: "No personal data is collected. Progress, fireflies and preferences are stored only on your device."
+    },
+    faqs: [
+      {
+        q: "Does Shadow Garden need an internet connection?",
+        a: "No. All 60 levels, the artwork, the music and the sound effects work fully offline. A network is used only when you buy something through the App Store or restore a purchase."
+      },
+      {
+        q: "How do I play?",
+        a: "Drag a paper shape to slide its shadow across the wall, pinch to move the paper closer to or further from the lamp (a closer paper casts a bigger shadow), and turn the round knob to rotate it. When the shadows together fill the silhouette painted on the wall without going outside its edges, the level is solved."
+      },
+      {
+        q: "I cannot get the shadow to fit exactly. Is the level broken?",
+        a: "Every level has at least one exact solution and the game checks for it when the level is built. If a shadow looks almost right, the usual fix is a small pinch: the size of a shadow changes very fast close to the lamp. Fireflies can also give you a hint."
+      },
+      {
+        q: "What are fireflies for?",
+        a: "A firefly shows you where one paper shape belongs. You earn fireflies by finishing levels and with three stars, and you can buy more. They are optional — every level can be solved without them."
+      },
+      {
+        q: "What does the Garden Pass include?",
+        a: "The pass is a one-time, non-consumable purchase. It unlocks chapters 4 to 6 (levels 31 to 60), adds fireflies, and includes all future chapters of the game. It never expires and can be restored with “Restore Purchases”."
+      },
+      {
+        q: "How are stars awarded?",
+        a: "Three stars means you solved the level without using a hint and within the level's par time. Two stars allow one hint and a little more time. Otherwise you still get one star and the level stays unlocked."
+      },
+      {
+        q: "How do I reset my progress?",
+        a: "Open Settings inside the game and choose “Reset progress”. This clears levels, stars and fireflies stored on the device but does not affect purchases; the pass can always be restored from the App Store."
+      },
+      {
+        q: "There is no sound. What should I check?",
+        a: "Check the music and effects switches in Settings, then make sure the Ring/Silent switch on the side of the iPhone is not set to silent and that the volume is turned up. Like most games, Shadow Garden stays silent when the device is muted."
+      }
+    ]
   }
 ];
 
