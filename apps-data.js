@@ -20,6 +20,64 @@ const SITE = {
    before the repository goes public. */
 const APPS = [
   {
+    id: "veil",
+    name: "Veil · 帷幕",
+    tagline: "A private browser that leaves no trace — everything lives in memory.",
+    bundleId: "com.aicoding.veil",
+    category: "Utilities",
+    platform: "iPhone (iOS 17+)",
+    accent: "#2EE6A8",
+    icon: "\u{1F6E1}",
+    appStoreUrl: "",
+    summary:
+      "Veil is a private browser for iPhone. Every tab runs in its own session container, and closing a tab destroys its cookies, cache and sign-in state on the spot. There is no history, no account, no cloud sync, no analytics and no third-party SDK: bookmarks and preferences are the only things written to disk, and \"Wipe and close all tabs\" destroys the rest in one tap. Built-in protection blocks ads and trackers with a bundled rule list, refuses location, camera, microphone, clipboard and local-file requests from pages, randomises Canvas/font/screen metrics against fingerprinting, and blurs the whole screen when the app goes to the background. The interface is localized into Simplified Chinese, Traditional Chinese, English, Japanese, Korean and Spanish.",
+    practices: {
+      onDevice:
+        "Bookmarks, the chosen search engine, protection switches and preferences are stored locally on your device with UserDefaults. Page data, cookies, cache and form entries are held in memory per tab and are destroyed when the tab closes or you wipe the session. Tabs and page content are never written to disk, so nothing is restored on the next launch.",
+      cloud:
+        "No cloud sync, no account server and no backup of browsing data. Deleting the app deletes the local bookmarks and preferences.",
+      account: "No account, sign-up or login is required.",
+      tracking:
+        "No advertising identifiers, cross-app tracking, device fingerprinting, analytics or third-party SDKs are used. Search terms are sent only to the search engine you choose.",
+      ads: "The app contains no ads of its own. Its blocking rules come from a bundled, open rule list and are evaluated on the device.",
+      purchases:
+        "Veil is a one-time paid download. There are no subscriptions, no in-app purchases and no payment flow inside the app. Apple processes the purchase and any refund request.",
+      network:
+        "The app talks to the internet only to load the pages you ask for. Blocking rules ship inside the app, so no rule-download or telemetry request is made.",
+      permissions:
+        "Face ID / Touch ID is used only to unlock the app when App Lock is turned on (off by default). The app never requests location, contacts, photos or microphone access; pages that ask for location, camera, microphone, clipboard or file access are denied.",
+      dataCollected:
+        "No personal data is collected. Bookmarks and preferences stay on the device."
+    },
+    faqs: [
+      {
+        q: "Does Veil keep any browsing history?",
+        a: "No. There is no history list at all. Pages, cookies and form entries live in memory inside each tab and are destroyed when the tab closes or you tap Wipe. Only bookmarks and settings are saved, and they are listed in the privacy policy."
+      },
+      {
+        q: "Why does a website say it cannot access my location or camera?",
+        a: "Veil denies location, camera, microphone, clipboard and local-file requests from pages by default, and shows a one-time banner when a page asks. This is the Device info protection group in Settings; each switch can be turned off if you need a site to work."
+      },
+      {
+        q: "Does the lock icon in the address bar mean the site is safe?",
+        a: "No. It only means the connection is encrypted (HTTPS). Veil does not force HTTP sites to HTTPS, and it does not run a reputation or phishing database, so check the domain before you type anything into a page."
+      },
+      {
+        q: "How does Wipe work if there is no server?",
+        a: "Everything happens on the device. Wipe closes every tab, which destroys its session container, and clears the in-memory page cache. Nothing is uploaded and no copy is kept, so a wiped session cannot be recovered."
+      },
+      {
+        q: "The interface is in the wrong language. How do I change it?",
+        a: "Veil follows the system language of iOS. To switch, open Settings → General → Language & Region and pick one of the supported languages (Simplified Chinese, Traditional Chinese, English, Japanese, Korean, Spanish), then reopen Veil."
+      },
+      {
+        q: "I found a bug or a page that renders badly. Where do I report it?",
+        a: "Use Settings → Rate & feedback inside the app, or email the support address on this page with the app version, iPhone model, iOS version, the URL that failed and a screenshot if possible."
+      }
+    ]
+  },
+
+  {
     id: "mathgarden",
     name: "MathGarden · 数学花园 / 數學花園",
     tagline: "Picture-first primary maths, fully offline, no account.",
